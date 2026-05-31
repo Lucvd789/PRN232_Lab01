@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="BusinessObjects/BusinessObjects.csproj" />
+  <Project Path="DataAccess/DataAccess.csproj" />
+  <Project Path="ProductManagementWebClient/ProductManagementWebClient.csproj" />
+  <Project Path="ProjectManagementAPI/ProjectManagementAPI.csproj" />
+  <Project Path="Repositories/Repositories.csproj" />
+</Solution>
